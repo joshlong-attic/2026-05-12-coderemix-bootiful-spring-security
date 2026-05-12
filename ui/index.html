@@ -1,0 +1,15 @@
+<html>
+ <head></head>
+ <body> 
+  <script> 
+
+   addEventListener('load', async e => { 
+    const message = await window.fetch('/api/message')
+    const json = await message.json()
+    const str  = await json['message']
+    document.getElementById('m').innerHTML = str 
+   })
+  </script>
+  <div id="m"> </div>
+ </body>
+</html>
